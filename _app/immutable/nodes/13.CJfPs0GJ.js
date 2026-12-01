@@ -1,0 +1,1 @@
+import{t as e}from"../chunks/P3Pd_6ND.js";import{t}from"../chunks/D8TMBFI5.js";var n=e({load:()=>r}),r=()=>({props:{title:`violin beginner resources`,excerpt:`Some basics for learning violin.`}});export{t as component,n as universal};
